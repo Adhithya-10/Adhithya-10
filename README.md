@@ -1,8 +1,8 @@
 # Hey, I'm Adhi 👋
 
-**AI Product Builder · ECE Undergraduate · Class of 2028**
+**AI Product Builder**
 
-I'm Adhithya S., studying Electronics and Communication Engineering at SIMATS Engineering. I build developer tools, experiment with AI agents and design connected devices.
+I'm Adhithya S. I build developer tools, experiment with AI agents and design connected devices.
 
 I’m drawn to projects where the interface matters as much as the engineering. Whether I’m working with AI usage logs or sensor readings, I want people to be able to see what changed and decide what to do next.
 
